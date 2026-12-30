@@ -3,6 +3,7 @@ user stories and acceptance criteria for online resume builder management system
 
 ### US-1: User Registration
 
+As a job seeker, I want to register on the system so that I can create and save my resumes.
 -Given the user is on the registration page
 -When valid personal details and password are entered
 -Then the system should create a new user account
